@@ -14,6 +14,10 @@ I wrote the spec, chose the rules and reviewed every change. An AI coding agent 
 
 - [world-cup-draft](https://github.com/joesmiths2/world-cup-draft): a 2026 World Cup side game that set my fantasy league's draft order. TypeScript scoring engine with Jest tests, deployed to GitHub Pages. [Live site](https://joesmiths2.github.io/world-cup-draft/)
 
+## Agent skills
+
+- [agent-skills](https://github.com/joesmiths2/agent-skills): skills I've written for AI coding agents. The first is `coach`, which has the agent coach me test-first while I write the code.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/joe-smith-75b726133/)
